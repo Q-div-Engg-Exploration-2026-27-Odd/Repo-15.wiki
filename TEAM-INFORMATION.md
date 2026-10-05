@@ -1,1 +1,6 @@
-.
+| Sl. No. | Name | USN | EMAIL ID |
+|---------|------|-----|------|
+| 1 | PRATIKSHA GULAPPANAVAR| 01FE26BEC111 | 01FE26BEC111@kletech.ac.in |
+| 2 | RUCHITA R DESAI | 01FE26BEC110 | 01FE26BEC110@kletech.ac.in |
+| 3 | SUHAIL JANNATAKHAN | 01FE26BEC101 | 01FE26BEC101@kletech.ac.in |
+| 4 | PRASANNA BALANGOUDARA | 01FE26BEC100 | 01FE26BEC100@kletech.ac.in |
