@@ -29,6 +29,19 @@ Design 5
 
 
 
+| DESIGN OBJECTIVE | WEIGHTS | DESIGN1 | DESIGN2 | DESIGN3 | DESIGN4 | DESIGN5 |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| SAFETY | 9 | + | DATUM | + | - | + |
+| EASE OF USE | 7 | + | DATUM | + | + | - |
+| PORTABILITY | 5 | -- | DATUM | ++ | + | + |
+| USE OF STANDARD PARTS | 6 | ++ | DATUM | - | + | -- |
+| COST | 6 | - | DATUM | + | - | ++ |
+| **SCORE(+)** | | 28 | 0 | 32 | 18 | 26 |
+| **SCORE(-)** | | -16 | 0 | -6 | -15 | -19 |
+| **TOTAL** | | **12** | **0** | **26** | **3** | **7** |
+
+
+
 
 
 
