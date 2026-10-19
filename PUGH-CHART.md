@@ -1,0 +1,8 @@
+ASSIGNMENT OF VALUES
+| OBJECTIVES | WEIGHTS |
+|------------|---------|
+| SAFETY | 9 |
+| EASE OF USE | 7 |
+| PORTABILITY | 5 |
+| USE OF STANDARD | 6 |
+| COST | 6 |
