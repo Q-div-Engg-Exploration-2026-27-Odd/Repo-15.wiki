@@ -7,4 +7,28 @@ ASSIGNMENT OF VALUES
 | USE OF STANDARD | 6 |
 | COST | 6 |
 
-<img width="360" height="200" alt="WhatsApp Image 2026-10-19 at 6 56 59 PM" src="https://github.com/user-attachments/assets/d17b36cd-9040-4d02-8af5-b7f21df072ed" />
+Design 1
+
+<img width="800" height="400" alt="WhatsApp Image 2026-10-19 at 6 56 59 PM" src="https://github.com/user-attachments/assets/d17b36cd-9040-4d02-8af5-b7f21df072ed" />
+
+Design 2
+
+<img width="800" height="400" alt="WhatsApp Image 2026-10-19 at 6 56 58 PM" src="https://github.com/user-attachments/assets/abc6dbc3-4a33-4fab-bef3-0558d8563598" />
+
+Design 3 
+
+<img width="800" height="400" alt="WhatsApp Image 2026-10-19 at 6 58 56 PM" src="https://github.com/user-attachments/assets/828e5b4e-298c-4110-b6e2-ce70d6fa0165" />
+
+Design 4
+
+<img width="800" height="400" alt="WhatsApp Image 2026-10-19 at 6 59 56 PM" src="https://github.com/user-attachments/assets/8ed9aacb-9ee9-4cb0-acbd-9fe99d3e09ea" />
+
+Design 5
+
+<img width="800" height="400" alt="WhatsApp Image 2026-10-19 at 6 59 58 PM" src="https://github.com/user-attachments/assets/04bbc9bf-9065-4736-8c0d-c63269b65631" />
+
+
+
+
+
+
